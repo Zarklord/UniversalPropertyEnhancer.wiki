@@ -10,6 +10,7 @@ Inside that file put the following:
 key paletteSetButtonBackgroundIcon common~!bgicon.png #path to the bgicon
 key paletteSetButtonIcon common~!icon.png #path to the icon
 key paletteSetButtonLayout layouts~!0x98F661C7.layout #instanceID of the layout file to use
+#usually, the default layout file is what you want.
 texts paletteSetName
 	(0x0!0x0) "" #name that shows when you mouseover the icon
 end
